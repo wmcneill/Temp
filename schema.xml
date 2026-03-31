@@ -1,0 +1,994 @@
+<entities >
+  <entity name="aa1_activity" displayname="Activity" etc="10794" primaryidfield="aa1_activityid" primarynamefield="aa1_activityname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Activity" name="aa1_activityid" type="guid" primaryKey="true" />
+      <field displayname="Activity BaseName" name="aa1_activitybasename" type="string" customfield="true" />
+      <field displayname="Activity Name" name="aa1_activityname" type="string" customfield="true" />
+      <field displayname="ActivityKey" name="aa1_activitykey" type="number" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Facility" name="aa1_facility" type="entityreference" lookupType="aa1_facility" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Location" name="aa1_location" type="entityreference" lookupType="aa1_locationcode" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Phone" name="aa1_phone" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_appannouncement" displayname="App Announcement" etc="10866" primaryidfield="aa1_appannouncementid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="App Announcement" name="aa1_appannouncementid" type="guid" primaryKey="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Message" name="aa1_message" type="string" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Posted On" name="aa1_postedon" type="datetime" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Title" name="aa1_title" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_assettype" displayname="Asset Type" etc="10831" primaryidfield="aa1_assettypeid" primarynamefield="aa1_type" disableplugins="false">
+    <fields>
+      <field displayname="Asset Type" name="aa1_assettypeid" type="guid" primaryKey="true" />
+      <field displayname="AssetTypeKey" name="aa1_assettypekey" type="number" customfield="true" />
+      <field displayname="Code" name="aa1_code" type="string" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Review Interval" name="aa1_reviewinterval" type="number" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="aa1_type" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="businessunit" displayname="Business Unit" etc="10" primaryidfield="businessunitid" primarynamefield="name" disableplugins="false">
+    <fields>
+      <field displayname="Address 1: Address Type" name="address1_addresstypecode" type="optionsetvalue" />
+      <field displayname="Address 1: County" name="address1_county" type="string" />
+      <field displayname="Address 1: Fax" name="address1_fax" type="string" />
+      <field displayname="Address 1: ID" name="address1_addressid" type="guid" primaryKey="true" />
+      <field displayname="Address 1: Latitude" name="address1_latitude" type="float" />
+      <field displayname="Address 1: Longitude" name="address1_longitude" type="float" />
+      <field displayname="Address 1: Name" name="address1_name" type="string" />
+      <field displayname="Address 1: Post Office Box" name="address1_postofficebox" type="string" />
+      <field displayname="Address 1: Shipping Method" name="address1_shippingmethodcode" type="optionsetvalue" />
+      <field displayname="Address 1: Telephone 3" name="address1_telephone3" type="string" />
+      <field displayname="Address 1: UPS Zone" name="address1_upszone" type="string" />
+      <field displayname="Address 1: UTC Offset" name="address1_utcoffset" type="number" />
+      <field displayname="Address 2: Address Type" name="address2_addresstypecode" type="optionsetvalue" />
+      <field displayname="Address 2: County" name="address2_county" type="string" />
+      <field displayname="Address 2: Fax" name="address2_fax" type="string" />
+      <field displayname="Address 2: ID" name="address2_addressid" type="guid" primaryKey="true" />
+      <field displayname="Address 2: Latitude" name="address2_latitude" type="float" />
+      <field displayname="Address 2: Longitude" name="address2_longitude" type="float" />
+      <field displayname="Address 2: Name" name="address2_name" type="string" />
+      <field displayname="Address 2: Post Office Box" name="address2_postofficebox" type="string" />
+      <field displayname="Address 2: Shipping Method" name="address2_shippingmethodcode" type="optionsetvalue" />
+      <field displayname="Address 2: Telephone 1" name="address2_telephone1" type="string" />
+      <field displayname="Address 2: Telephone 2" name="address2_telephone2" type="string" />
+      <field displayname="Address 2: Telephone 3" name="address2_telephone3" type="string" />
+      <field displayname="Address 2: UPS Zone" name="address2_upszone" type="string" />
+      <field displayname="Address 2: UTC Offset" name="address2_utcoffset" type="number" />
+      <field displayname="Bill To City" name="address1_city" type="string" />
+      <field displayname="Bill To Country/Region" name="address1_country" type="string" />
+      <field displayname="Bill To State/Province" name="address1_stateorprovince" type="string" />
+      <field displayname="Bill To Street 1" name="address1_line1" type="string" />
+      <field displayname="Bill To Street 2" name="address1_line2" type="string" />
+      <field displayname="Bill To Street 3" name="address1_line3" type="string" />
+      <field displayname="Bill To ZIP/Postal Code" name="address1_postalcode" type="string" />
+      <field displayname="Business Unit" name="businessunitid" type="guid" primaryKey="true" />
+      <field displayname="Calendar" name="calendarid" type="entityreference" lookupType="calendar" />
+      <field displayname="Cost Center" name="costcenter" type="string" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Credit Limit" name="creditlimit" type="float" />
+      <field displayname="Currency" name="transactioncurrencyid" type="entityreference" lookupType="transactioncurrency" />
+      <field displayname="Description" name="description" type="string" />
+      <field displayname="Disable Reason" name="disabledreason" type="string" />
+      <field displayname="Division" name="divisionname" type="string" />
+      <field displayname="Email" name="emailaddress" type="string" />
+      <field displayname="Exchange Rate" name="exchangerate" type="decimal" />
+      <field displayname="File as Name" name="fileasname" type="string" />
+      <field displayname="FTP Site" name="ftpsiteurl" type="string" />
+      <field displayname="HLevel" name="aa1_hlevel" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Inheritance Mask" name="inheritancemask" type="number" />
+      <field displayname="Is Disabled" name="isdisabled" type="bool" />
+      <field displayname="Main Phone" name="address1_telephone1" type="string" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="name" type="string" />
+      <field displayname="NodeKey" name="aa1_nodekey" type="number" customfield="true" />
+      <field displayname="Org Type" name="aa1_orgtype" type="entityreference" lookupType="aa1_orgtype" customfield="true" />
+      <field displayname="Other Phone" name="address1_telephone2" type="string" />
+      <field displayname="Parent Business" name="parentbusinessunitid" type="entityreference" lookupType="businessunit" />
+      <field displayname="Picture" name="picture" type="string" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Ship To City" name="address2_city" type="string" />
+      <field displayname="Ship To Country/Region" name="address2_country" type="string" />
+      <field displayname="Ship To State/Province" name="address2_stateorprovince" type="string" />
+      <field displayname="Ship To Street 1" name="address2_line1" type="string" />
+      <field displayname="Ship To Street 2" name="address2_line2" type="string" />
+      <field displayname="Ship To Street 3" name="address2_line3" type="string" />
+      <field displayname="Ship To ZIP/Postal Code" name="address2_postalcode" type="string" />
+      <field displayname="Stock Exchange" name="stockexchange" type="string" />
+      <field displayname="Ticker Symbol" name="tickersymbol" type="string" />
+      <field displayname="UTC Offset" name="utcoffset" type="number" />
+      <field displayname="Website" name="websiteurl" type="string" />
+      <field displayname="Workflow Suspended" name="workflowsuspended" type="bool" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_command" displayname="Command" etc="10782" primaryidfield="aa1_commandid" primarynamefield="aa1_commandname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Command" name="aa1_commandid" type="guid" primaryKey="true" />
+      <field displayname="Command Name" name="aa1_commandname" type="string" customfield="true" />
+      <field displayname="CommandKey" name="aa1_commandkey" type="number" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_community" displayname="Community" etc="10792" primaryidfield="aa1_communityid" primarynamefield="aa1_communityname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="City Name" name="aa1_cityname" type="string" customfield="true" />
+      <field displayname="Community" name="aa1_communityid" type="guid" primaryKey="true" />
+      <field displayname="Community Name" name="aa1_communityname" type="string" customfield="true" />
+      <field displayname="CommunityBaseName" name="aa1_communitybasename" type="string" customfield="true" />
+      <field displayname="CommunityKey" name="aa1_communitykey" type="number" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation" name="aa1_installation" type="entityreference" lookupType="aa1_installationcode" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Postal Code" name="aa1_postalcode" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_country" displayname="Country" etc="10828" primaryidfield="aa1_countryid" primarynamefield="aa1_countryname" disableplugins="false">
+    <fields>
+      <field displayname="Country" name="aa1_countryid" type="guid" primaryKey="true" />
+      <field displayname="Country Name" name="aa1_countryname" type="string" customfield="true" />
+      <field displayname="CountryKey" name="aa1_countrykey" type="number" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="In-theater" name="aa1_intheater" type="bool" customfield="true" />
+      <field displayname="ISO" name="aa1_iso" type="string" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_departmentcode" displayname="Department Code" etc="10832" primaryidfield="aa1_departmentcodeid" primarynamefield="aa1_departmentname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Department Code" name="aa1_departmentcode" type="string" customfield="true" />
+      <field displayname="Department Name" name="aa1_departmentname" type="string" customfield="true" />
+      <field displayname="Department Title" name="aa1_departmenttitle" type="string" customfield="true" />
+      <field displayname="DepartmentCode" name="aa1_departmentcodeid" type="guid" primaryKey="true" />
+      <field displayname="DepartmentCodeKey" name="aa1_departmentcodekey" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_device" displayname="Device" etc="10853" primaryidfield="aa1_deviceid" primarynamefield="aa1_devicename" disableplugins="false">
+    <fields>
+      <field displayname="Activity" name="aa1_activity" type="entityreference" lookupType="aa1_activity" customfield="true" />
+      <field displayname="Alert/Alarms" name="aa1_alertalarms" type="bool" customfield="true" />
+      <field displayname="Asset ID" name="aa1_assetid" type="string" customfield="true" />
+      <field displayname="Asset Type" name="aa1_assettype" type="entityreference" lookupType="aa1_assettype" customfield="true" />
+      <field displayname="Cable Type" name="aa1_cabletype" type="optionsetvalue" customfield="true" />
+      <field displayname="Connector Type" name="aa1_connectortype" type="optionsetvalue" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="aa1_description" type="string" customfield="true" />
+      <field displayname="Device" name="aa1_deviceid" type="guid" primaryKey="true" />
+      <field displayname="Device Name" name="aa1_devicename" type="string" customfield="true" />
+      <field displayname="Device Type" name="aa1_devicetype" type="entityreference" lookupType="aa1_devicetype" customfield="true" />
+      <field displayname="DeviceKey" name="aa1_devicekey" type="number" customfield="true" />
+      <field displayname="DNS Servers" name="aa1_dnsservers" type="string" customfield="true" />
+      <field displayname="End-of-Life Date" name="aa1_endoflifedate" type="datetime" customfield="true" />
+      <field displayname="Facility" name="aa1_facility" type="entityreference" lookupType="aa1_facility" customfield="true" />
+      <field displayname="Firmware Version" name="aa1_firmwareversion" type="string" customfield="true" />
+      <field displayname="Hardware Version" name="aa1_hardwareversion" type="string" customfield="true" />
+      <field displayname="Host Name" name="aa1_hostname" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation Code" name="aa1_installationcode" type="entityreference" lookupType="aa1_installationcode" customfield="true" />
+      <field displayname="Installation Date" name="aa1_installationdate" type="datetime" customfield="true" />
+      <field displayname="Internet Connection Speed" name="aa1_internetconnectionspeed" type="optionsetvalue" customfield="true" />
+      <field displayname="IP Address" name="aa1_ipaddress" type="string" customfield="true" />
+      <field displayname="Is Virtual Machine" name="aa1_isvirtualmachine" type="bool" customfield="true" />
+      <field displayname="Last Maintenance Date" name="aa1_lastmaintenancedate" type="datetime" customfield="true" />
+      <field displayname="Manufacturer" name="aa1_manufacturer" type="entityreference" lookupType="aa1_devicemanufacture" customfield="true" />
+      <field displayname="Model Number" name="aa1_modelnumber" type="string" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Monitoring Enabled" name="aa1_monitoringenabled" type="bool" customfield="true" />
+      <field displayname="Next Maintenance Date" name="aa1_nextmaintenancedate" type="datetime" customfield="true" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Patch Panel Port" name="aa1_patchpanelport" type="string" customfield="true" />
+      <field displayname="Physical Dimensions" name="aa1_physicaldimensions" type="string" customfield="true" />
+      <field displayname="Rack Unit Position" name="aa1_rackunitposition" type="string" customfield="true" />
+      <field displayname="Rack/Cabinet Number" name="aa1_rackcabinetnumber" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="RowID" name="aa1_rowid" type="string" customfield="true" />
+      <field displayname="Serial Number" name="aa1_serialnumber" type="string" customfield="true" />
+      <field displayname="Service Tag" name="aa1_servicetag" type="string" customfield="true" />
+      <field displayname="Software Version" name="aa1_softwareversion" type="string" customfield="true" />
+      <field displayname="Status" name="aa1_status" type="entityreference" lookupType="aa1_techsvcstatus" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Subnet Mask" name="aa1_subnetmask" type="string" customfield="true" />
+      <field displayname="System Owner Validation Date" name="aa1_systemownervalidationdate" type="datetime" customfield="true" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Uptime/Downtime" name="aa1_uptimedowntime" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Vendor Name" name="aa1_vendorname" type="string" customfield="true" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="VLAN ID" name="aa1_vlanid" type="string" customfield="true" />
+      <field displayname="Warranty Information" name="aa1_warrantyinformation" type="string" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_devicemanufacture" displayname="Device Manufacture" etc="10864" primaryidfield="aa1_devicemanufactureid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Device Manufacture" name="aa1_devicemanufactureid" type="guid" primaryKey="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_devicetype" displayname="Device Type" etc="10855" primaryidfield="aa1_devicetypeid" primarynamefield="aa1_devicetype" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Device Type" name="aa1_devicetype" type="string" customfield="true" />
+      <field displayname="Device Type" name="aa1_devicetypeid" type="guid" primaryKey="true" />
+      <field displayname="DeviceTypeKey" name="aa1_devicetypekey" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_directorate" displayname="Directorate" etc="10788" primaryidfield="aa1_directorateid" primarynamefield="aa1_directoratename" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Command" name="aa1_command" type="entityreference" lookupType="aa1_command" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Directorate" name="aa1_directorateid" type="guid" primaryKey="true" />
+      <field displayname="Directorate Name" name="aa1_directoratename" type="string" customfield="true" />
+      <field displayname="Directorate Short Name" name="aa1_directorateshortname" type="string" customfield="true" />
+      <field displayname="DirectorateKey" name="aa1_directoratekey" type="number" customfield="true" />
+      <field displayname="IMCOM" name="aa1_imcom" type="bool" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_facility" displayname="Facility" etc="10793" primaryidfield="aa1_facilityid" primarynamefield="aa1_facilityname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Building Number" name="aa1_buildingnameornumber" type="string" customfield="true" />
+      <field displayname="Cable Type" name="aa1_cabletype" type="optionsetvalue" customfield="true" />
+      <field displayname="Community" name="aa1_community" type="entityreference" lookupType="aa1_community" customfield="true" />
+      <field displayname="Connector Type" name="aa1_connectortype" type="optionsetvalue" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Facility" name="aa1_facilityid" type="guid" primaryKey="true" />
+      <field displayname="Facility BaseName" name="aa1_facilitybasename" type="string" customfield="true" />
+      <field displayname="Facility Name" name="aa1_facilityname" type="string" customfield="true" />
+      <field displayname="Facility Type" name="aa1_facilitytype" type="entityreference" lookupType="aa1_facilitytype" customfield="true" />
+      <field displayname="FacilityKey" name="aa1_facilitykey" type="number" customfield="true" />
+      <field displayname="GPS Coordinates" name="aa1_gpscoordinates" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Internet Connection Speed" name="aa1_internetconnectionspeed" type="optionsetvalue" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Patch Panel Location" name="aa1_patchpanellocation" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Street Name" name="aa1_streetname" type="string" customfield="true" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_facilitytype" displayname="Facility Type" etc="10829" primaryidfield="aa1_facilitytypeid" primarynamefield="aa1_facilitytype" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Facility Type" name="aa1_facilitytype" type="string" customfield="true" />
+      <field displayname="FacilityType" name="aa1_facilitytypeid" type="guid" primaryKey="true" />
+      <field displayname="FacilityTypeKey" name="aa1_facilitytypekey" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="ShortName" name="aa1_shortname" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_fundcode" displayname="Fund Code" etc="10833" primaryidfield="aa1_fundcodeid" primarynamefield="aa1_fundname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Fund Code" name="aa1_fundcode" type="string" customfield="true" />
+      <field displayname="Fund Name" name="aa1_fundname" type="string" customfield="true" />
+      <field displayname="Fund Title" name="aa1_fundtitle" type="string" customfield="true" />
+      <field displayname="FundCode" name="aa1_fundcodeid" type="guid" primaryKey="true" />
+      <field displayname="FundCodeKey" name="aa1_fundcodekey" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_giso" displayname="GISO" etc="10854" primaryidfield="aa1_gisoid" primarynamefield="aa1_gisoname" disableplugins="false">
+    <fields>
+      <field displayname="Appointee" name="aa1_appointee" type="entityreference" lookupType="aa1_person" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="GISO" name="aa1_gisoid" type="guid" primaryKey="true" />
+      <field displayname="GISO Name" name="aa1_gisoname" type="string" customfield="true" />
+      <field displayname="GISOKey" name="aa1_gisokey" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation Code" name="aa1_installationcode" type="entityreference" lookupType="aa1_installationcode" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Role" name="aa1_role" type="entityreference" lookupType="aa1_itrole" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_installationcode" displayname="Installation Code" etc="10789" primaryidfield="aa1_installationcodeid" primarynamefield="aa1_installationname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Auxiliary" name="aa1_auxiliary" type="bool" customfield="true" />
+      <field displayname="Capitalized" name="aa1_capitalized" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Directorate" name="aa1_directorate" type="entityreference" lookupType="aa1_directorate" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation Code" name="aa1_installationcode" type="string" customfield="true" />
+      <field displayname="Installation Name" name="aa1_installationname" type="string" customfield="true" />
+      <field displayname="Installation Title" name="aa1_installationtitle" type="string" customfield="true" />
+      <field displayname="InstallationCode" name="aa1_installationcodeid" type="guid" primaryKey="true" />
+      <field displayname="InstallationCodeKey" name="aa1_installationcodekey" type="number" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="RemarksDevices" name="aa1_remarksdevices" type="string" customfield="true" />
+      <field displayname="RemarksGiso" name="aa1_remarksgiso" type="string" customfield="true" />
+      <field displayname="RemarksLocationCodes" name="aa1_remarkslocationcodes" type="string" customfield="true" />
+      <field displayname="State" name="aa1_state" type="entityreference" lookupType="aa1_state" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_itrole" displayname="IT Role" etc="10830" primaryidfield="aa1_itroleid" primarynamefield="aa1_role" disableplugins="false">
+    <fields>
+      <field displayname="Code" name="aa1_code" type="string" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="IT Role" name="aa1_itroleid" type="guid" primaryKey="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Role" name="aa1_role" type="string" customfield="true" />
+      <field displayname="RoleKey" name="aa1_rolekey" type="number" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_locationcode" displayname="Location Code" etc="10791" primaryidfield="aa1_locationcodeid" primarynamefield="aa1_locationname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Fund Code" name="aa1_fundcode" type="entityreference" lookupType="aa1_fundcode" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation Code" name="aa1_installationcode" type="entityreference" lookupType="aa1_installationcode" customfield="true" />
+      <field displayname="Location Cd" name="aa1_locationcd" type="string" customfield="true" />
+      <field displayname="Location Code" name="aa1_locationcode" type="string" customfield="true" />
+      <field displayname="Location Name" name="aa1_locationname" type="string" customfield="true" />
+      <field displayname="Location Title" name="aa1_locationtitle" type="string" customfield="true" />
+      <field displayname="LocationCode" name="aa1_locationcodeid" type="guid" primaryKey="true" />
+      <field displayname="LocationCodeKey" name="aa1_locationcodekey" type="number" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Program Code" name="aa1_programcode" type="entityreference" lookupType="aa1_programcode" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_mdep" displayname="MDEP" etc="10835" primaryidfield="aa1_mdepid" primarynamefield="aa1_mdepname" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="MDEP" name="aa1_mdepid" type="guid" primaryKey="true" />
+      <field displayname="MDEP Name" name="aa1_mdepname" type="string" customfield="true" />
+      <field displayname="MDEPKey" name="aa1_mdepkey" type="number" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_module" displayname="Module" etc="10856" primaryidfield="aa1_moduleid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Module" name="aa1_moduleid" type="guid" primaryKey="true" />
+      <field displayname="Module_ID" name="aa1_module_id" type="number" customfield="true" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="ShortName" name="aa1_shortname" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_nafi" displayname="NAFI" etc="10795" primaryidfield="aa1_nafiid" primarynamefield="aa1_nafiname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Activity" name="aa1_activity" type="entityreference" lookupType="aa1_activity" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Department Code" name="aa1_departmentcode" type="entityreference" lookupType="aa1_departmentcode" customfield="true" />
+      <field displayname="Has Employees" name="aa1_hasemployees" type="bool" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Is APF" name="aa1_isapf" type="bool" customfield="true" />
+      <field displayname="Is Current" name="aa1_iscurrent" type="bool" customfield="true" />
+      <field displayname="Location Code" name="aa1_locationcode" type="entityreference" lookupType="aa1_locationcode" customfield="true" />
+      <field displayname="MDEP" name="aa1_mdep" type="entityreference" lookupType="aa1_mdep" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="NAFI" name="aa1_nafiid" type="guid" primaryKey="true" />
+      <field displayname="NAFI Name" name="aa1_nafiname" type="string" customfield="true" />
+      <field displayname="NAFIKey" name="aa1_nafikey" type="number" customfield="true" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Tag" name="aa1_tag" type="string" customfield="true" />
+      <field displayname="TeamOrgID" name="aa1_teamorgid" type="number" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="aa1_nafitype" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_node" displayname="Node" etc="10837" primaryidfield="aa1_nodeid" primarynamefield="aa1_orgname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="HLevel" name="aa1_hlevel" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="LtBound" name="aa1_ltbound" type="number" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Node" name="aa1_nodeid" type="guid" primaryKey="true" />
+      <field displayname="NodeKey" name="aa1_nodekey" type="number" customfield="true" />
+      <field displayname="Ordinal" name="aa1_ordinal" type="number" customfield="true" />
+      <field displayname="Org Name" name="aa1_orgname" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="OrgID" name="aa1_orgid" type="number" customfield="true" />
+      <field displayname="Parent" name="aa1_parent" type="entityreference" lookupType="aa1_node" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="RtBound" name="aa1_rtbound" type="number" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="aa1_type" type="entityreference" lookupType="aa1_orgtype" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_orgtype" displayname="Org Type" etc="10836" primaryidfield="aa1_orgtypeid" primarynamefield="aa1_type" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Org Type" name="aa1_orgtypeid" type="guid" primaryKey="true" />
+      <field displayname="OrgTypeKey" name="aa1_orgtypekey" type="number" customfield="true" />
+      <field displayname="Owner" name="ownerid" type="owner" />
+      <field displayname="Owning Business Unit" name="owningbusinessunit" type="entityreference" lookupType="businessunit" />
+      <field displayname="Owning Team" name="owningteam" type="entityreference" lookupType="team" />
+      <field displayname="Owning User" name="owninguser" type="entityreference" lookupType="systemuser" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="aa1_type" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_person" displayname="Person" etc="10838" primaryidfield="aa1_personid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Email" name="aa1_email" type="string" customfield="true" />
+      <field displayname="First Name" name="aa1_firstname" type="string" customfield="true" />
+      <field displayname="GQ" name="aa1_gq" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Installation" name="aa1_installation" type="entityreference" lookupType="aa1_installationcode" customfield="true" />
+      <field displayname="Last HR Hit" name="aa1_lasthrhit" type="datetime" customfield="true" />
+      <field displayname="Last Name" name="aa1_lastname" type="string" customfield="true" />
+      <field displayname="Manning Document" name="aa1_manningdocument" type="string" customfield="true" />
+      <field displayname="Middle Name" name="aa1_middlename" type="string" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="NPKey" name="aa1_npkey" type="number" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Person" name="aa1_personid" type="guid" primaryKey="true" />
+      <field displayname="Position" name="aa1_position" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_programcode" displayname="Program Code" etc="10834" primaryidfield="aa1_programcodeid" primarynamefield="aa1_programname" disableplugins="false">
+    <fields>
+      <field displayname="Active" name="aa1_active" type="bool" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="MDEP" name="aa1_mdep" type="entityreference" lookupType="aa1_mdep" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Program Code" name="aa1_programcode" type="string" customfield="true" />
+      <field displayname="Program Name" name="aa1_programname" type="string" customfield="true" />
+      <field displayname="Program Title" name="aa1_programtitle" type="string" customfield="true" />
+      <field displayname="ProgramCode" name="aa1_programcodeid" type="guid" primaryKey="true" />
+      <field displayname="ProgramCodeKey" name="aa1_programcodekey" type="number" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_state" displayname="State" etc="10825" primaryidfield="aa1_stateid" primarynamefield="aa1_statename" disableplugins="false">
+    <fields>
+      <field displayname="Country" name="aa1_country" type="entityreference" lookupType="aa1_country" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="In-theater" name="aa1_intheater" type="bool" customfield="true" />
+      <field displayname="ISO" name="aa1_iso" type="string" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="State" name="aa1_stateid" type="guid" primaryKey="true" />
+      <field displayname="State Name" name="aa1_statename" type="string" customfield="true" />
+      <field displayname="StateKey" name="aa1_statekey" type="number" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC" name="aa1_utc" type="entityreference" lookupType="aa1_utc" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="team" displayname="Team" etc="9" primaryidfield="teamid" primarynamefield="name" disableplugins="false">
+    <fields>
+      <field displayname="(Deprecated) Process Stage" name="stageid" type="guid" />
+      <field displayname="(Deprecated) Traversed Path" name="traversedpath" type="string" />
+      <field displayname="Administrator" name="administratorid" type="entityreference" lookupType="systemuser" />
+      <field displayname="Business Unit" name="businessunitid" type="entityreference" lookupType="businessunit" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Currency" name="transactioncurrencyid" type="entityreference" lookupType="transactioncurrency" />
+      <field displayname="Default Queue" name="queueid" type="entityreference" lookupType="queue" />
+      <field displayname="Description" name="description" type="string" />
+      <field displayname="Email" name="emailaddress" type="string" />
+      <field displayname="Exchange Rate" name="exchangerate" type="decimal" />
+      <field displayname="HLevel" name="aa1_hlevel" type="number" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Is Default" name="isdefault" type="bool" />
+      <field displayname="Is System Managed" name="systemmanaged" type="bool" />
+      <field displayname="Membership Type" name="membershiptype" type="optionsetvalue" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="ModuleID" name="aa1_moduleid" type="number" customfield="true" />
+      <field displayname="Object Id for a group" name="azureactivedirectoryobjectid" type="guid" />
+      <field displayname="OrgID" name="aa1_orgid" type="number" customfield="true" />
+      <field displayname="Process" name="processid" type="guid" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Team" name="teamid" type="guid" primaryKey="true" />
+      <field displayname="Team Name" name="name" type="string" />
+      <field displayname="Team Template Identifier" name="teamtemplateid" type="entityreference" lookupType="teamtemplate" />
+      <field displayname="Team Type" name="teamtype" type="optionsetvalue" />
+      <field displayname="Yomi Name" name="yominame" type="string" />
+    </fields>
+    <relationships>
+      <relationship name="teamroles" manyToMany="true" isreflexive="false" relatedEntityName="teamroles" m2mTargetEntity="role" m2mTargetEntityPrimaryKey="roleid" />
+      <relationship name="teammembership" manyToMany="true" isreflexive="false" relatedEntityName="teammembership" m2mTargetEntity="systemuser" m2mTargetEntityPrimaryKey="systemuserid" />
+      <relationship name="teamsyncattributemappingprofiles" manyToMany="true" isreflexive="false" relatedEntityName="teamsyncattributemappingprofiles" m2mTargetEntity="syncattributemappingprofile" m2mTargetEntityPrimaryKey="syncattributemappingprofileid" />
+      <relationship name="teamprofiles" manyToMany="true" isreflexive="false" relatedEntityName="teamprofiles" m2mTargetEntity="fieldsecurityprofile" m2mTargetEntityPrimaryKey="fieldsecurityprofileid" />
+    </relationships>
+  </entity>
+  <entity name="aa1_techsvcstatus" displayname="TechSvc Status" etc="10868" primaryidfield="aa1_techsvcstatusid" primarynamefield="aa1_status" disableplugins="false">
+    <fields>
+      <field displayname="Code" name="aa1_code" type="string" customfield="true" />
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Remarks" name="aa1_remarks" type="string" customfield="true" />
+      <field displayname="Status" name="aa1_status" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="TechSvc Status" name="aa1_techsvcstatusid" type="guid" primaryKey="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Trigger" name="aa1_trigger" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_uservisit" displayname="User Visit" etc="10865" primaryidfield="aa1_uservisitid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Last Visit" name="aa1_lastvisit" type="datetime" customfield="true" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="User Email" name="aa1_useremail" type="string" customfield="true" />
+      <field displayname="User Visit" name="aa1_uservisitid" type="guid" primaryKey="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_utc" displayname="UTC" etc="10827" primaryidfield="aa1_utcid" primarynamefield="aa1_utcname" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="DST End" name="aa1_dstend" type="datetime" customfield="true" />
+      <field displayname="DST Start" name="aa1_dststart" type="datetime" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC" name="aa1_utcid" type="guid" primaryKey="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="UTC Name" name="aa1_utcname" type="string" customfield="true" />
+      <field displayname="UTCKey" name="aa1_utckey" type="number" customfield="true" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="aa1_x_config" displayname="x_Config" etc="10824" primaryidfield="aa1_x_configid" primarynamefield="aa1_name" disableplugins="false">
+    <fields>
+      <field displayname="Created By" name="createdby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created By (Delegate)" name="createdonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified By" name="modifiedby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified By (Delegate)" name="modifiedonbehalfby" type="entityreference" lookupType="systemuser" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="aa1_name" type="string" customfield="true" />
+      <field displayname="Organization Id" name="organizationid" type="entityreference" lookupType="organization" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Value" name="aa1_value" type="string" customfield="true" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="x_Config" name="aa1_x_configid" type="guid" primaryKey="true" />
+    </fields>
+    <relationships />
+  </entity>
+</entities>
